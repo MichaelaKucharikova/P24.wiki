@@ -6,10 +6,12 @@ Rok: 		2024/2025
 Predmet: 	Internet veci
 Ročník: 	2. RŠI
 
-## Cieľ projektu: 	Cieľom projektu je vytvoriť svetelný senzor. Senzor bude využívať 
+## Cieľ projektu: 	
+Cieľom projektu je vytvoriť svetelný senzor. Senzor bude využívať 
 mikrokotrolér ESP32, LDR svetelný senzor a rezistor. Senzor bude zaznamenávať intenzitu svetla.
 
-## Použitie v praxi: 	Projekt môže byť využitý v ekológií, pri zisťovaní intenzity svetelného 
+## Použitie v praxi: 	
+Projekt môže byť využitý v ekológií, pri zisťovaní intenzity svetelného 
 smogu.
 Taktiež v školách , pri vyhodnocovaní dostatočného osvetlenia tried.
 
