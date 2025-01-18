@@ -1,10 +1,10 @@
 # P24 - Zapojenie svetelného senzora
 
-
-## Vypracovala: 	Mgr. Michaela Kucháriková
-## Rok: 		2024/2025
-## Predmet: 		Internet veci
-## Ročník: 		2. RŠI
+## Základné údaje o autorovi: 
+Vypracovala: 	Mgr. Michaela Kucháriková
+Rok: 		2024/2025
+Predmet: 	Internet veci
+Ročník: 	2. RŠI
 
 ## Cieľ projektu: 	Cieľom projektu je vytvoriť svetelný senzor. Senzor bude využívať 
 mikrokotrolér ESP32, LDR svetelný senzor a rezistor. Senzor bude zaznamenávať intenzitu svetla.
